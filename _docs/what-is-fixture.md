@@ -1,4 +1,4 @@
-What is a Test Fixture?
+# What is a Test Fixture?
 
 A test fixture is the fixed environment and setup needed to run a test reliably and consistently. It's everything that must be in place before your test runs — and cleaned up after it finishes.
 

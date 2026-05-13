@@ -1,4 +1,4 @@
-### How `with sync_playwright() as p:` and `yield` Work Together
+# How `with sync_playwright() as p:` and `yield` Work Together
 
 Look at this part of your fixture:
 
